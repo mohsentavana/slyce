@@ -1,0 +1,11 @@
+﻿dist/
+build/
+*.log
+*.bin
+*.elf
+*.map
+backups/
+hashes.txt
+*.pcap
+.vscode/
+.env
